@@ -3,8 +3,7 @@ import json
 from pathlib import Path
 import build_v3_notebooks as v3
 
-ROOT = Path(__file__).resolve().parent.parent
-
+ROOT = Path(__file__).resolve()
 def build():
     source = json.loads((ROOT/'notebooks/v3.1_minimax_h3_i2v.ipynb').read_text())
     watch = next(''.join(c['source']) for c in source['cells'] if 'def generate_default_watch_anchor' in ''.join(c['source']))
