@@ -1,0 +1,1 @@
+@https://github.com/Xubi1241/jupi/blob/0369b59b776df6940e3203cfd271b86ce08be71d/notebooks/v4_0_minimax_h3_image_colab_demo.ipynb
